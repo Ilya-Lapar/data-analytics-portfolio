@@ -1,0 +1,21 @@
+# Python
+__pycache__/
+
+# macOS / Windows служебные файлы
+.DS_Store
+Thumbs.db
+
+# Jupyter служебные файлы
+.ipynb_checkpoints/
+
+# Локальные данные и временные файлы
+data/
+outputs/
+
+# Конфиденциальные данные (датасеты и базы)
+datasets/
+
+# Недоделанные проекты
+churn_analysis_bank/
+other_projects/
+ted_talks_tableau/
